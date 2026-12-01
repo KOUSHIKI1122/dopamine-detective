@@ -5,9 +5,7 @@ This tiny temporal-difference learning model reproduces a famous result: the sur
 ![dopamine detective](dopamine_detective.png)
 
 ## Run it
-
-    pip install numpy matplotlib
-    python detective.py
+[**Try it live →**](https://koushiki1122.github.io/dopamine-detective/)
 
 ## Play with it
 
